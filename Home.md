@@ -1,3 +1,3 @@
-Welcome to the Javascript-higher-order-functions- wiki!
+# Welcome to the Javascript-higher-order-functions- wiki!
 
-#STILL IN WORK!
+STILL IN WORK!
