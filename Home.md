@@ -53,12 +53,14 @@ console.log(output)//Outputs 4
 The anonymous version could be often seen in [jQuery](https://www.w3schools.com/jquery/jquery_callback.asp).
 
 Javascript offers already useful Higher-order functions. The following listed are used in this project:
-1. [_**forEach()**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
-2. [_**map()**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
-3. [_**filter()**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
-4. [_**reduce()**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)
-5. [_**reduceRight(**_)](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/ReduceRight)
-6. [_**sort()**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+1. [_**forEach()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+2. [_**map()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+3. [_**filter()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+4. [_**reduce()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce)
+5. [_**reduceRight(**_)](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/ReduceRight)
+6. [_**sort()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+
+Those six have some properties in comon, like: 
 
 
 STILL IN WORK!
