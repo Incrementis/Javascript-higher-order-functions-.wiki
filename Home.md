@@ -18,7 +18,8 @@ function callbackFunction(x, y)
    return x * y;
 }
 
-//Call - "callbackFunction" is not executed in the parameter and will be called later within "mainFunction"
+//Call - "callbackFunction" is not executed in the parameter 
+//and will be called later within "mainFunction"
 console.log(mainFunction(2, 2, callbackFunction));//Outputs 4
 
 ``` 
