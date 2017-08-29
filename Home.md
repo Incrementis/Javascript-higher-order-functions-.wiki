@@ -52,7 +52,7 @@ console.log(output)//Outputs 4
 ```
 The anonymous version could be often seen in [jQuery](https://www.w3schools.com/jquery/jquery_callback.asp).
 
-Javascript offers already useful Higher-order functions. The following listed are used in this project:
+Javascript offers already useful Higher-order functions. The following functions listed are used in this project:
 1. [_**forEach()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 2. [_**map()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
 3. [_**filter()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
@@ -60,7 +60,28 @@ Javascript offers already useful Higher-order functions. The following listed ar
 5. [_**reduceRight(**_)](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/ReduceRight)
 6. [_**sort()**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
-Those six have some properties in comon, like: 
+The first five ( _**sort()**_ excluded ) have some parameters in common which could be used in a callback function:
+* _**currentValue**_ : Gives access to the current value in an array
+* _**index**_ : Gives access to the index for the current value in an array
+* _**array**_ : The array which is processed by the High-order function
+ 
+
+# Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-higher-order-functions-/blob/master/wiki_images/Figure1.JPG)
+
+The user input seen in the picture above is the one which is used for all examples.
+
+* Button "_FOREACH_":
+* Button "_MAP_":
+* Button "_FILTER_":
+* Button "_REDUCE_":
+* Button "_REDUCE RIGHT_":
+* Button "_SORT_":
+
+
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
 
 
 STILL IN WORK!
