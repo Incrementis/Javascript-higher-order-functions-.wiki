@@ -23,7 +23,7 @@ function callbackFunction(x, y)
 console.log(mainFunction(2, 2, callbackFunction));//Outputs 4
 
 ``` 
-One thing which is important to understand is that _**callbackFunction**_ could be defined differently (e.g. `return x + y`) and it will still work fine. Following this insight, High-order functions gives the developer a certain flexibility to change or write callback functions as they need it whithin a specific frame.
+One thing which is important to understand is that _**callbackFunction**_ could be defined differently (e.g. `return x + y`) and it will still work fine. Following this insight, High-order functions give the developer a certain flexibility to change or write callback functions as they need it whithin a specific frame.
 
 Another way is to write a callback function as an anonymous function, like this:
 
