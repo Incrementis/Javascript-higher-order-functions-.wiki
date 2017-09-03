@@ -1,8 +1,8 @@
 # Welcome to the Javascript-higher-order-functions- wiki!
 
 
-Higher-order functions are functions which take as an argument another function or return a function as a result.
-The function given as an argument are known as [callback functions](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function).
+Higher-order functions are functions which take as arguments another functions or return a functions as a result.
+The functions given as an arguments are known as [callback functions](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function).
 An simple example could be as follows:
 
 ```javascript
