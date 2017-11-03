@@ -1,5 +1,8 @@
 # Welcome to the Javascript-higher-order-functions- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
 
 Higher-order functions are functions which take as arguments another functions or return functions as their result.
 The functions given as arguments are known as [callback functions](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function).
