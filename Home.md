@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-an-own-high-order-function-/wiki)
 ***
 
 Higher-order functions are functions which take as arguments another functions or return functions as their result.
